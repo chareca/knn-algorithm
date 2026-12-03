@@ -1,7 +1,5 @@
 # KNN Diabetes Prediction Algorithm
 
-This project was done by **Nicolás Chareca**, **Pablo Carro**, **Jianliang Chen** and **Adrián Baquedano**.
-
 This was a part of the subject Algorithms in the [Computer Science Major](https://www.unavarra.es/en/sites/grados/informatica-y-telecomunicacion/ingenieria-informatica/presentacion.html) in the [Public University of Navarre](https://www.unavarra.es/home), in which we were prompted to program the KNN Algorithm to predict a topic of our choice.
 
 The bot uses the [KNN (K-Nearest-Neighbors]([https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)) algorithm to find the closest K examples that matches the prompted subject.
